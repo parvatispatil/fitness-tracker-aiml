@@ -1,0 +1,92 @@
+/* 🌈 Background */
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #74ebd5, #9face6);
+  margin: 0;
+  padding: 0;
+}
+
+/* 📦 Container */
+.container {
+  text-align: center;
+  padding: 20px;
+}
+
+/* 🧾 Title */
+h1 {
+  color: #2c3e50;
+  margin-bottom: 20px;
+}
+
+/* 🔄 Layout */
+.row {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+/* 💳 Card */
+.card {
+  background: white;
+  padding: 20px;
+  width: 320px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  margin: 10px;
+}
+
+/* 🔤 Inputs */
+input {
+  padding: 10px;
+  margin: 6px;
+  width: 85%;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+/* 🔘 Buttons */
+button {
+  padding: 8px 15px;
+  margin: 5px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  background: #28a745;
+  color: white;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #218838;
+}
+
+/* ❌ Delete Button */
+button.delete {
+  background: #dc3545;
+}
+
+button.delete:hover {
+  background: #c82333;
+}
+
+/* 📋 List */
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background: #f1f1f1;
+  margin: 8px 0;
+  padding: 10px;
+  border-radius: 10px;
+  word-wrap: break-word;
+}
+
+/* 📊 Summary */
+.card p {
+  font-size: 16px;
+  margin: 8px 0;
+}
